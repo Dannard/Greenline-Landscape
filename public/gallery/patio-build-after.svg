@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Finished paver patio installation">
+  <rect width="1200" height="800" fill="#dbe7ef"/>
+  <rect y="250" width="1200" height="550" fill="#729f62"/>
+  <polygon points="180,330 1020,300 1120,690 100,720" fill="#cbb9a0"/>
+  <g stroke="#a79074" stroke-width="4" opacity="0.8">
+    <line x1="220" y1="380" x2="1060" y2="350"/>
+    <line x1="240" y1="440" x2="1080" y2="410"/>
+    <line x1="260" y1="500" x2="1100" y2="470"/>
+    <line x1="280" y1="560" x2="1110" y2="530"/>
+    <line x1="300" y1="620" x2="1120" y2="590"/>
+  </g>
+  <g fill="#466f3f">
+    <ellipse cx="120" cy="280" rx="70" ry="44"/>
+    <ellipse cx="1040" cy="250" rx="88" ry="52"/>
+  </g>
+  <text x="40" y="80" fill="#ffffff" font-size="56" font-family="Arial, sans-serif" font-weight="700">After</text>
+</svg>

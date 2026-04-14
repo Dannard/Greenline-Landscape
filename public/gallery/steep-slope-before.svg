@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Overgrown slope before landscaping">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b7c7d9"/>
+      <stop offset="100%" stop-color="#e8edf3"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4d5f3c"/>
+      <stop offset="100%" stop-color="#2f3d2f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <polygon points="0,470 1200,340 1200,800 0,800" fill="url(#ground)"/>
+  <path d="M0 560 C220 500, 450 640, 700 560 C900 500, 1040 620, 1200 560" stroke="#3a2a1d" stroke-width="20" fill="none" opacity="0.5"/>
+  <g fill="#1f2e20">
+    <circle cx="180" cy="430" r="100"/>
+    <circle cx="350" cy="390" r="130"/>
+    <circle cx="580" cy="420" r="120"/>
+    <circle cx="840" cy="360" r="140"/>
+    <circle cx="1060" cy="410" r="110"/>
+  </g>
+  <text x="40" y="80" fill="#ffffff" font-size="56" font-family="Arial, sans-serif" font-weight="700">Before</text>
+</svg>

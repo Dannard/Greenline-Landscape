@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Backyard dirt area before patio installation">
+  <rect width="1200" height="800" fill="#dbe7ef"/>
+  <rect y="270" width="1200" height="530" fill="#7c6a54"/>
+  <path d="M0 650 Q280 620 520 700 T1200 690" fill="#5f4d3b"/>
+  <g fill="#8f7a61" opacity="0.7">
+    <circle cx="210" cy="530" r="90"/>
+    <circle cx="480" cy="590" r="100"/>
+    <circle cx="780" cy="540" r="94"/>
+    <circle cx="1030" cy="610" r="88"/>
+  </g>
+  <text x="40" y="80" fill="#ffffff" font-size="56" font-family="Arial, sans-serif" font-weight="700">Before</text>
+</svg>

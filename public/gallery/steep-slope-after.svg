@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Front yard after slope redesign">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#b5d7f0"/>
+      <stop offset="100%" stop-color="#f0f7fb"/>
+    </linearGradient>
+    <linearGradient id="lawn" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#8ab86a"/>
+      <stop offset="100%" stop-color="#5f8747"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#sky2)"/>
+  <polygon points="0,470 1200,340 1200,800 0,800" fill="url(#lawn)"/>
+  <path d="M0 560 C220 500, 450 640, 700 560 C900 500, 1040 620, 1200 560" stroke="#d6c3a2" stroke-width="28" fill="none"/>
+  <g fill="#3f7340">
+    <ellipse cx="160" cy="470" rx="70" ry="42"/>
+    <ellipse cx="320" cy="440" rx="78" ry="48"/>
+    <ellipse cx="510" cy="470" rx="74" ry="44"/>
+    <ellipse cx="760" cy="420" rx="92" ry="52"/>
+    <ellipse cx="990" cy="470" rx="84" ry="50"/>
+  </g>
+  <text x="40" y="80" fill="#ffffff" font-size="56" font-family="Arial, sans-serif" font-weight="700">After</text>
+</svg>

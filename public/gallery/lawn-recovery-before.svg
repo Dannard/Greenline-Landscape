@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Patchy lawn before treatment">
+  <rect width="1200" height="800" fill="#d5e4f0"/>
+  <rect y="280" width="1200" height="520" fill="#8f9d6d"/>
+  <g>
+    <circle cx="120" cy="520" r="56" fill="#b49d75"/>
+    <circle cx="300" cy="620" r="62" fill="#af966f"/>
+    <circle cx="520" cy="510" r="74" fill="#ad936b"/>
+    <circle cx="730" cy="600" r="66" fill="#a78d66"/>
+    <circle cx="910" cy="520" r="70" fill="#b49d75"/>
+    <circle cx="1080" cy="610" r="54" fill="#af966f"/>
+  </g>
+  <g stroke="#54703f" stroke-width="8" opacity="0.65">
+    <line x1="180" y1="340" x2="210" y2="390"/>
+    <line x1="350" y1="330" x2="380" y2="385"/>
+    <line x1="680" y1="350" x2="710" y2="410"/>
+    <line x1="930" y1="340" x2="960" y2="395"/>
+  </g>
+  <text x="40" y="80" fill="#ffffff" font-size="56" font-family="Arial, sans-serif" font-weight="700">Before</text>
+</svg>
