@@ -47,7 +47,7 @@ export async function POST(request: NextRequest) {
       });
 
       calendarEventId = event.id ?? undefined;
-    } catch (error) {
+    } catch {
       calendarWarning = "Booking saved, but confirmation is still processing.";
     }
 
